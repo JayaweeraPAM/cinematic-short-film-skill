@@ -11,7 +11,7 @@ Blender owns shape and placement. Unreal owns surface, light, effects, cameras a
 - Reuse mesh data (Alt+D linked copies) for rocks, posts and arches. The exporter writes each mesh once and places every copy.
 - Leave a gap of zero between road and wall, and sink objects slightly into the ground, so nothing floats.
 - Keep faces pointing outward, including tunnel linings, where outward means towards the road.
-- Name objects clearly and name material slots by surface (`Rock`, `Asphalt`, `Stone`), because Unreal materials are assigned by slot name.
+- Name objects after their asset id in the bible, and name material slots by surface (`Rock`, `Asphalt`, `Stone`), because Unreal materials are assigned by slot name.
 - Unwrap close surfaces. Large rock can use triplanar materials in Unreal instead.
 - Collections named `_something` are not exported. Use them for guides and camera helpers.
 
